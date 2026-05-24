@@ -1,0 +1,25 @@
+# Java / Maven
+target/
+*.class
+
+# React / Node
+node_modules/
+dist/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
+
+# macOS junk
+.DS_Store
+__MACOSX/
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+Thumbs.db
